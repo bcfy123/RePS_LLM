@@ -1,4 +1,5 @@
-# LLM-Augmented Progressive Search for Efficient Multi-Robot Task Planning (Submitted to the [*Journal of Intelligent Manufacturing*](https://link.springer.com/journal/10845))
+# LLM-Augmented Progressive Search for Efficient Multi-Robot Task Planning 
+
 Here we show the related code for the Retrieval-augmented Progressive Search with LLMs
 (RePS-LLM) paper. The code will be updated dynamically in the future. As illustrated in [Figure 1](#fig-reps-llm-framework), RePS-LLM is a novel planning framework that combines LLMs with the capabilities of search algorithms to identify efficient action plans for multi-robot collaboration.
 
